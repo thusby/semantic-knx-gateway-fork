@@ -7,11 +7,11 @@ It is a full **semantic runtime engine**: group addresses are just transport bin
 
 ---
 
-## Kvifor eg har laga denne forken
+## Why I forked this project
 
-Det var stas å få gatewayen i gang og sjå dei første KNX-telegramma koma inn. Me byrja med å lytta. No kan eg følgja med på kva som skjer på bussen og lesa verdiane frå eit API. Då API-et gav oss `null` der me venta ein verdi, fekk eg også høve til å bidra med ein liten fiks og ein test.
+It was fun to get the gateway running and see the first KNX telegrams come in. We started in read-only mode, and I liked being able to follow what was happening on the bus and read the values through an API. When the API returned `null` where we expected a value, I got the chance to contribute a small fix and a regression test.
 
-Takk til Noschvie og alle som har bidrege for at de deler arbeidet. Eg gler meg til å prøva meir. [Originalprosjektet](https://github.com/Noschvie/semantic-knx-gateway)
+Thanks to Noschvie and everyone who helped build this. I'm looking forward to trying more of it. [Upstream project](https://github.com/Noschvie/semantic-knx-gateway)
 
 ---
 
