@@ -7,6 +7,14 @@ It is a full **semantic runtime engine**: group addresses are just transport bin
 
 ---
 
+## Kvifor eg har laga denne forken
+
+Det var stas å få gatewayen i gang og sjå dei første KNX-telegramma koma inn. Me byrja med å lytta. No kan eg følgja med på kva som skjer på bussen og lesa verdiane frå eit API. Då API-et gav oss `null` der me venta ein verdi, fekk eg også høve til å bidra med ein liten fiks og ein test.
+
+Takk til Noschvie og alle som har bidrege for at de deler arbeidet. Eg gler meg til å prøva meir. [Originalprosjektet](https://github.com/Noschvie/semantic-knx-gateway)
+
+---
+
 ## What it does
 
 - Connects to KNX/IP interfaces via tunnelling (UDP 3671)
